@@ -1,25 +1,26 @@
-import logo from './logo.svg';
 import './App.css';
+import Vegeta from "./Components/Vegeta";
+import Goku from "./Components/Goku";
+import Frieza from "./Components/Frieza";
+import ErrorBoundary from "./Components/ErrorBoundary";
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+    return (
+        <div className="container text-center ">
+            <h1>Cliquez sur les gentils</h1>
+            <div className="row px-auto">
+                <ErrorBoundary>
+                    <Vegeta/>
+                </ErrorBoundary>
+                <ErrorBoundary>
+                    <Goku/>
+                </ErrorBoundary>
+                <ErrorBoundary>
+                    <Frieza/>
+                </ErrorBoundary>
+            </div>
+        </div>
+    );
 }
 
 export default App;
